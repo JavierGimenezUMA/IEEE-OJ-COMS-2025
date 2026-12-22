@@ -4,7 +4,7 @@
 
 📄 **"Spectral Shaping Method for OFDM Combining Time-shifted Active Interference Cancellation and Adaptive Symbol Transition"**, submitted to **IEEE Open Journal of the Communications Society**, 2025
 
-📌 DOI: 
+📌 DOI: https://doi.org/10.1109/OJCOMS.2025.3571196
 
 ## Overview
 This repository contains:
